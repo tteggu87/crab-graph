@@ -1,0 +1,8 @@
+interface:
+  display_name: "Crab Graph"
+  short_description: "Raw sources to domain graph SSOT"
+  brand_color: "#2563EB"
+  default_prompt: "Use $crab-graph to turn these raw sources into a little-crab domain ontology graph SSOT."
+policy:
+  allow_implicit_invocation: true
+

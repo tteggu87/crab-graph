@@ -1,0 +1,35 @@
+[
+  {
+    "name": "plantontology_raw_to_domain_graph",
+    "prompt": "Use crab graph for PlantOntology. Raw sources are species JSON, nursery farms, climate indicators, and regulations. Design the little-crab workflow.",
+    "expectations": [
+      "Treats the domain graph as SSOT",
+      "Uses little-crab MCP checkpoints explicitly",
+      "Uses 9-space grammar as a semantic lens",
+      "Keeps Species and COMPANION_OF as domain schema elements",
+      "Includes representative Cypher queries"
+    ]
+  },
+  {
+    "name": "fantasy_worldbuilding_domain_graph",
+    "prompt": "Use crab graph to ingest a fantasy worldbuilding export where characters, guilds, artifacts, kingdoms, and regions should be queried directly.",
+    "expectations": [
+      "Designs domain labels and relations directly",
+      "Does not collapse labels into concept/Entity by default",
+      "Requires provenance back to raw export records",
+      "Uses ontology_manifest as orientation",
+      "Includes validation and read-only query checks"
+    ]
+  },
+  {
+    "name": "restaurant_awards_domain_graph",
+    "prompt": "Use crab graph for a restaurant awards ontology pack. I want Restaurant RECEIVED_AWARD Award queries to be first-class.",
+    "expectations": [
+      "Makes Restaurant and Award first-class domain nodes",
+      "Makes RECEIVED_AWARD a first-class domain relation",
+      "Includes raw-to-graph mapping rules",
+      "Specifies little-crab MCP ingest and verification",
+      "Avoids presenting canonical/hybrid alternatives"
+    ]
+  }
+]
